@@ -1,0 +1,8 @@
+{
+  "plugins": {
+    "probe/test": {
+      "enabled": true,
+      "gitUrl": "https://github.com/marckwei/cursor_t.git"
+    }
+  }
+}
